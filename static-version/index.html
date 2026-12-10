@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Choko Berry — Handcrafted Homemade Chocolates</title>
+  <meta name="description" content="Luxury homemade chocolates — dry fruit bars, Kunafa chocolates, custom name chocolates, hampers & gifts. Order online or enquire for bulk orders." />
+  <meta name="theme-color" content="#140a06" />
+  <meta property="og:title" content="Choko Berry — Handcrafted Homemade Chocolates" />
+  <meta property="og:description" content="Melted at home. Mixed with love. Order handcrafted chocolates, gifts & hampers." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍫</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-loading">
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" id="preloader">
+    <div class="pre-inner">
+      <svg class="pre-logo" viewBox="0 0 200 200" aria-hidden="true">
+        <defs>
+          <clipPath id="preClip"><circle cx="100" cy="100" r="78"/></clipPath>
+        </defs>
+        <circle cx="100" cy="100" r="80" fill="none" stroke="#d6ad60" stroke-width="1.5" opacity=".5"/>
+        <g clip-path="url(#preClip)">
+          <path id="preFill" d="M0 200 V140 Q25 128 50 140 T100 140 T150 140 T200 140 T250 140 V200Z" fill="#5a3220"/>
+        </g>
+        <text x="100" y="112" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="38" font-style="italic" fill="#f3d79a">CB</text>
+      </svg>
+      <p class="pre-count"><span id="preCount">0</span>%</p>
+      <p class="pre-text">Melting the chocolate…</p>
+    </div>
+    <div class="pre-curtain"></div>
+  </div>
+
+  <!-- ============ CURSOR ============ -->
+  <div class="cursor" aria-hidden="true"><div class="cursor-dot"></div><div class="cursor-ring"><span class="cursor-label"></span></div></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="brand" data-magnetic>
+      <span class="brand-mark">CB</span>
+      <span class="brand-text">Choko Berry<small>Homemade Chocolates</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#shop">Shop</a>
+      <a href="#craft">Craft Your Own</a>
+      <a href="#gifts">Gifts</a>
+      <a href="#snap">Snap &amp; Win</a>
+      <a href="#bulk">Bulk Orders</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="cart-btn" id="cartBtn" aria-label="Open cart" data-magnetic>
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- mobile menu -->
+  <div class="mmenu" id="mmenu" aria-hidden="true">
+    <nav>
+      <a href="#shop">Shop</a>
+      <a href="#craft">Craft Your Own</a>
+      <a href="#gifts">Gifts &amp; Hampers</a>
+      <a href="#snap">Snap &amp; Win</a>
+      <a href="#bulk">Bulk Orders</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="mmenu-foot">
+      <a class="js-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="js-call" href="#">Call</a>
+      <a class="js-insta" href="#" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="glow g1"></div><div class="glow g2"></div>
+        <div class="grain"></div>
+      </div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow"><span class="line"></span> Handcrafted in small batches</p>
+          <h1 class="hero-title">
+            <span class="split">Melted at home.</span>
+            <span class="split italic gold">Mixed with love.</span>
+          </h1>
+          <p class="hero-sub">Premium chocolate, slow‑melted in our kitchen and folded with roasted badaam, pista, kaju, kesar, rose and Dubai‑style kunafa. Gift boxes, custom name chocolates, hampers and more.</p>
+          <div class="hero-ctas">
+            <a href="#shop" class="btn btn-gold" data-magnetic data-cursor="Shop"><span>Shop the Collection</span></a>
+            <a href="#craft" class="btn btn-ghost" data-magnetic data-cursor="Create"><span>Craft Your Own</span></a>
+          </div>
+          <ul class="hero-tags">
+            <li>100% Homemade</li><li>No Preservatives</li><li>Made Fresh to Order</li>
+          </ul>
+        </div>
+        <div class="hero-visual" id="heroVisual">
+          <div class="hero-ring"></div>
+          <div class="hero-ring r2"></div>
+          <div class="hero-slab" id="heroSlab"></div>
+          <div class="floaters" id="floaters"></div>
+          <div class="hero-badge" data-cursor="Kunafa!">
+            <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#circ">✦ DUBAI KUNAFA ✦ NOW AVAILABLE </textPath></text></svg>
+            <span>NEW</span>
+          </div>
+        </div>
+      </div>
+      <a href="#story" class="scroll-hint" aria-label="Scroll down"><span>Scroll</span><i></i></a>
+    </section>
+
+    <!-- marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marquee">
+        <span>Badaam</span><b>✦</b><span>Pista</span><b>✦</b><span>Kaju</span><b>✦</b><span>Kunafa</span><b>✦</b><span>Kesar</span><b>✦</b><span>Rose</span><b>✦</b><span>Biscoff</span><b>✦</b><span>Fruit &amp; Nut</span><b>✦</b><span>Hazelnut</span><b>✦</b><span>Coffee</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- ============ STORY ============ -->
+    <section class="story" id="story">
+      <svg class="drip drip-top" data-drip="#140a06" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div class="container story-inner">
+        <p class="eyebrow dark"><span class="line"></span> Our story</p>
+        <p class="story-text" id="storyText">It started in a small kitchen, with a double boiler, a slab of the finest couverture and a family that couldn't stop asking for more. Every bar is still melted, mixed, moulded and wrapped by hand — no factories, no shortcuts, just chocolate made the way it should be.</p>
+        <div class="story-feats">
+          <div class="feat"><span class="feat-num" data-count="45">0</span><span class="feat-plus">+</span><p>Flavours &amp; fillings</p></div>
+          <div class="feat"><span class="feat-num" data-count="100">0</span><span class="feat-plus">%</span><p>Handmade at home</p></div>
+          <div class="feat"><span class="feat-num" data-count="0">0</span><span class="feat-plus"></span><p>Preservatives added</p></div>
+          <div class="feat"><span class="feat-num" data-count="24">0</span><span class="feat-plus">h</span><p>From kitchen to you</p></div>
+        </div>
+      </div>
+      <div class="story-floats" aria-hidden="true" id="storyFloats"></div>
+    </section>
+
+    <!-- ============ SHOP ============ -->
+    <section class="shop" id="shop">
+      <div class="container">
+        <div class="sec-head">
+          <p class="eyebrow dark"><span class="line"></span> The Collection</p>
+          <h2 class="sec-title reveal-title">Rich Flavours. <em>Pure Ingredients.</em></h2>
+          <p class="sec-sub">Every piece is made fresh after you order. Tap <b>Add</b> to fill your box.</p>
+        </div>
+        <div class="filters" id="filters" role="tablist">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="boxes">Signature Boxes</button>
+          <button class="chip" data-filter="dryfruit">Dry Fruit Bars</button>
+          <button class="chip" data-filter="kunafa">Kunafa</button>
+          <button class="chip" data-filter="shapes">Shapes &amp; Fun</button>
+          <button class="chip" data-filter="gifts">Gifts &amp; Hampers</button>
+          <span class="chip-indicator" id="chipIndicator"></span>
+        </div>
+        <div class="grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ CRAFT YOUR OWN ============ -->
+    <section class="craft" id="craft">
+      <svg class="drip drip-top" data-drip="#f6eee2" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div class="container">
+        <div class="sec-head light">
+          <p class="eyebrow"><span class="line"></span> Customised Chocolates</p>
+          <h2 class="sec-title reveal-title">Craft <em>your own</em> chocolate</h2>
+          <p class="sec-sub">Pick a base, a shape and your toppings, then add a name or message. Watch it come together live.</p>
+        </div>
+        <div class="craft-grid">
+          <div class="craft-stage">
+            <div class="stage-plate"></div>
+            <div class="craft-preview" id="craftPreview"></div>
+            <div class="stage-price"><small>Your creation</small><strong id="craftPrice">₹120</strong></div>
+            <button class="stage-random" id="craftRandom" data-cursor="Surprise">🎲 Surprise me</button>
+          </div>
+          <div class="craft-controls">
+            <div class="ctrl">
+              <h4><span>01</span> Choose your base</h4>
+              <div class="swatches" id="baseOpts"></div>
+            </div>
+            <div class="ctrl">
+              <h4><span>02</span> Pick a shape</h4>
+              <div class="opts" id="shapeOpts"></div>
+            </div>
+            <div class="ctrl">
+              <h4><span>03</span> Add toppings <small>(tap to add or remove)</small></h4>
+              <div class="opts tops" id="topOpts"></div>
+            </div>
+            <div class="ctrl">
+              <h4><span>04</span> Write a name or message <small>(+₹30)</small></h4>
+              <input type="text" id="craftText" maxlength="12" placeholder="e.g. Riya ❤" autocomplete="off" />
+            </div>
+            <div class="ctrl ctrl-row">
+              <div class="qty" id="craftQty">
+                <button data-d="-1" aria-label="Decrease">−</button><span>1</span><button data-d="1" aria-label="Increase">+</button>
+              </div>
+              <button class="btn btn-gold btn-wide" id="craftAdd" data-magnetic><span>Add to Box</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS (horizontal) ============ -->
+    <section class="process" id="process">
+      <div class="process-head container">
+        <p class="eyebrow"><span class="line"></span> From pot to box</p>
+        <h2 class="sec-title">How every bar is <em>born</em></h2>
+      </div>
+      <div class="h-wrap">
+        <div class="h-track" id="hTrack">
+          <article class="panel">
+            <div class="panel-art" id="artMelt"></div>
+            <span class="panel-num">01</span>
+            <h3>Melt</h3>
+            <p>Premium couverture is melted slowly in a double boiler and tempered by hand until it's glossy and snaps cleanly.</p>
+          </article>
+          <article class="panel">
+            <div class="panel-art" id="artMix"></div>
+            <span class="panel-num">02</span>
+            <h3>Mix</h3>
+            <p>Freshly roasted badaam, pista, kaju, kesar strands, rose petals and crunchy kunafa are folded in by hand.</p>
+          </article>
+          <article class="panel">
+            <div class="panel-art" id="artMould"></div>
+            <span class="panel-num">03</span>
+            <h3>Mould</h3>
+            <p>Poured into bars, hearts, letters, lollipops and shapes, then left to set naturally.</p>
+          </article>
+          <article class="panel">
+            <div class="panel-art" id="artWrap"></div>
+            <span class="panel-num">04</span>
+            <h3>Wrap</h3>
+            <p>Packed into gift‑ready boxes, sealed with a ribbon and a handwritten note, then sent to your door.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SNAP & WIN ============ -->
+    <section class="snap" id="snap">
+      <div class="container snap-grid">
+        <div class="snap-copy">
+          <p class="eyebrow"><span class="line"></span> A little game</p>
+          <h2 class="sec-title">Snap the bar. <em>Win a treat.</em></h2>
+          <p class="sec-sub">Break off every piece to unlock a secret discount code. Go on, it's very satisfying.</p>
+          <div class="snap-meter"><div class="snap-meter-fill" id="snapFill"></div></div>
+          <p class="snap-status"><span id="snapCount">0</span> / 12 pieces snapped</p>
+        </div>
+        <div class="snap-stage">
+          <div class="snap-bar" id="snapBar" data-cursor="Snap!"></div>
+          <div class="snap-reward" id="snapReward">
+            <p class="sr-kicker">You unlocked</p>
+            <p class="sr-big">10% OFF</p>
+            <button class="sr-code" id="snapCode" data-cursor="Copy">SNAP10</button>
+            <p class="sr-note">Applied automatically at checkout ✨</p>
+            <div class="sr-actions">
+              <button class="btn btn-gold btn-sm" id="snapShare"><span>Share with friends</span></button>
+              <button class="btn btn-ghost btn-sm" id="snapReset"><span>Play again</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GIFTS & OCCASIONS ============ -->
+    <section class="gifts" id="gifts">
+      <svg class="drip drip-top" data-drip="#1f110a" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div class="container">
+        <div class="sec-head">
+          <p class="eyebrow dark"><span class="line"></span> Chocolate Gifting</p>
+          <h2 class="sec-title reveal-title">A box for <em>every occasion</em></h2>
+          <p class="sec-sub">Festivals, birthdays, weddings or a simple thank you. We make the box, add your note and wrap it beautifully.</p>
+        </div>
+        <div class="occ-grid" id="occGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="love" id="love">
+      <div class="container sec-head light">
+        <p class="eyebrow"><span class="line"></span> Sweet words</p>
+        <h2 class="sec-title reveal-title">Loved in <em>every bite</em></h2>
+      </div>
+      <div class="love-rows">
+        <div class="love-row" id="loveRow1"></div>
+        <div class="love-row reverse" id="loveRow2"></div>
+      </div>
+    </section>
+
+    <!-- ============ BULK ============ -->
+    <section class="bulk" id="bulk">
+      <div class="container bulk-grid">
+        <div class="bulk-copy">
+          <p class="eyebrow dark"><span class="line"></span> Bulk &amp; Corporate Orders</p>
+          <h2 class="sec-title">Planning something <em>big?</em></h2>
+          <p class="sec-sub">Weddings, return gifts, Diwali and corporate hampers, birthday party favours, or custom branded chocolates. We make bulk orders with your names, logos and colours.</p>
+          <ul class="tiers">
+            <li><strong>25+</strong><span>boxes</span><em>Special pricing</em></li>
+            <li><strong>50+</strong><span>boxes</span><em>Custom packaging</em></li>
+            <li><strong>100+</strong><span>boxes</span><em>Logo &amp; branding</em></li>
+          </ul>
+          <div class="contact-cards">
+            <a class="ccard js-wa" href="#" target="_blank" rel="noopener" data-magnetic>
+              <i>💬</i><span><small>WhatsApp</small><b class="js-phone-text">+91 99999 99999</b></span>
+            </a>
+            <a class="ccard js-call" href="#" data-magnetic>
+              <i>📞</i><span><small>Call us</small><b class="js-phone-text">+91 99999 99999</b></span>
+            </a>
+            <a class="ccard js-mail" href="#" data-magnetic>
+              <i>✉️</i><span><small>Email</small><b class="js-email-text">orders@chokoberry.in</b></span>
+            </a>
+            <a class="ccard js-insta" href="#" target="_blank" rel="noopener" data-magnetic>
+              <i>📸</i><span><small>Instagram</small><b class="js-insta-text">@chokoberry</b></span>
+            </a>
+          </div>
+        </div>
+        <form class="bulk-form" id="bulkForm" novalidate>
+          <h3>Bulk order enquiry</h3>
+          <p class="form-note">Tell us what you need and we'll reply within a few hours.</p>
+          <div class="field"><input id="bName" required placeholder=" " /><label for="bName">Your name</label></div>
+          <div class="field"><input id="bPhone" type="tel" required placeholder=" " /><label for="bPhone">Phone / WhatsApp</label></div>
+          <div class="field-row">
+            <div class="field"><select id="bOcc"><option>Wedding</option><option>Diwali / Festival</option><option>Corporate</option><option>Birthday / Party</option><option>Rakhi</option><option>Eid</option><option>Other</option></select><label for="bOcc" class="fixed">Occasion</label></div>
+            <div class="field"><input id="bQty" type="number" min="10" required placeholder=" " /><label for="bQty">No. of boxes</label></div>
+          </div>
+          <div class="field"><input id="bDate" type="date" placeholder=" " /><label for="bDate" class="fixed">Needed by</label></div>
+          <div class="field"><textarea id="bMsg" rows="3" placeholder=" "></textarea><label for="bMsg">Details: flavours, budget, branding</label></div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-dark" data-via="wa" data-magnetic><span>Send on WhatsApp</span></button>
+            <button type="submit" class="btn btn-outline-dark" data-via="mail" data-magnetic><span>Send by Email</span></button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq" id="faq">
+      <div class="container faq-grid">
+        <div>
+          <p class="eyebrow dark"><span class="line"></span> Good to know</p>
+          <h2 class="sec-title">Questions, <em>answered</em></h2>
+        </div>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contact">
+    <svg class="drip drip-top" data-drip="#f6eee2" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <div class="container">
+      <div class="foot-cta">
+        <h2 class="foot-big">Got a craving?</h2>
+        <a href="#shop" class="btn btn-gold" data-magnetic><span>Order Now</span></a>
+      </div>
+      <div class="foot-grid">
+        <div>
+          <a href="#top" class="brand"><span class="brand-mark">CB</span><span class="brand-text">Choko Berry<small>Homemade Chocolates</small></span></a>
+          <p class="foot-note">Handcrafted chocolates, made fresh to order in small batches with love.</p>
+        </div>
+        <div>
+          <h5>Explore</h5>
+          <a href="#shop">Shop</a><a href="#craft">Craft your own</a><a href="#gifts">Gifts &amp; hampers</a><a href="#bulk">Bulk orders</a>
+        </div>
+        <div>
+          <h5>Contact</h5>
+          <a class="js-wa" href="#" target="_blank" rel="noopener">WhatsApp: <span class="js-phone-text">+91 99999 99999</span></a>
+          <a class="js-mail" href="#"><span class="js-email-text">orders@chokoberry.in</span></a>
+          <a class="js-insta" href="#" target="_blank" rel="noopener"><span class="js-insta-text">@chokoberry</span></a>
+          <span class="js-city-text">Your City, India</span>
+        </div>
+        <div>
+          <h5>Share the love</h5>
+          <p class="foot-note">Know a chocolate lover? Send them this site.</p>
+          <button class="btn btn-ghost btn-sm" id="shareSite"><span>Share website</span></button>
+        </div>
+      </div>
+      <p class="copy">© <span id="year"></span> Choko Berry Homemade Chocolates · Made with ❤ &amp; cocoa</p>
+    </div>
+  </footer>
+
+  <!-- floating buttons -->
+  <a class="wa-float js-wa" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" width="26" height="26" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7Zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.7 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.2-.3-.3-.6-.4Z"/></svg>
+  </a>
+  <button class="cart-fab" id="cartFab" aria-label="Open cart">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+    <span class="cart-count" id="cartCountFab">0</span>
+  </button>
+
+  <!-- ============ CART DRAWER ============ -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer" aria-label="Your cart">
+    <div class="drawer-head">
+      <h3>Your Box</h3>
+      <button class="x" id="drawerClose" aria-label="Close cart">✕</button>
+    </div>
+    <div class="free-bar"><p id="freeText">Add ₹999 more for free delivery</p><div><i id="freeFill"></i></div></div>
+    <div class="drawer-items" id="drawerItems"></div>
+    <div class="drawer-foot">
+      <div class="row"><span>Subtotal</span><strong id="subTotal">₹0</strong></div>
+      <p class="tiny">Delivery charges are confirmed on WhatsApp based on your location.</p>
+      <button class="btn btn-gold btn-wide" id="checkoutBtn"><span>Checkout</span></button>
+    </div>
+  </aside>
+
+  <!-- ============ CHECKOUT MODAL ============ -->
+  <div class="modal" id="checkoutModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="x" data-close aria-label="Close">✕</button>
+      <h3>Almost there 🍫</h3>
+      <p class="form-note">Fill in your details. Your order goes straight to us on WhatsApp so we can confirm it.</p>
+      <form id="checkoutForm" novalidate>
+        <div class="field"><input id="cName" required placeholder=" " /><label for="cName">Full name</label></div>
+        <div class="field"><input id="cPhone" type="tel" required placeholder=" " /><label for="cPhone">Phone / WhatsApp</label></div>
+        <div class="field"><textarea id="cAddr" rows="2" required placeholder=" "></textarea><label for="cAddr">Delivery address with pincode</label></div>
+        <div class="field-row">
+          <div class="field"><input id="cDate" type="date" placeholder=" " /><label for="cDate" class="fixed">Delivery date</label></div>
+          <div class="field"><select id="cPay"><option>Cash on Delivery</option><option>UPI / GPay / PhonePe</option></select><label for="cPay" class="fixed">Payment</label></div>
+        </div>
+        <div class="field"><input id="cNote" placeholder=" " /><label for="cNote">Gift note / instructions (optional)</label></div>
+        <div class="coupon">
+          <input id="cCoupon" placeholder="Coupon code" />
+          <button type="button" id="applyCoupon">Apply</button>
+        </div>
+        <div class="summary" id="summary"></div>
+        <button type="submit" class="btn btn-gold btn-wide"><span>Place Order on WhatsApp</span></button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ============ SUCCESS MODAL ============ -->
+  <div class="modal" id="successModal" aria-hidden="true">
+    <div class="modal-card success">
+      <button class="x" data-close aria-label="Close">✕</button>
+      <div class="success-icon">🎉</div>
+      <h3>Order placed!</h3>
+      <p>Your order <b id="orderId"></b> is ready to send. If WhatsApp didn't open, use one of the buttons below.</p>
+      <div class="form-actions">
+        <a class="btn btn-gold" id="successWa" target="_blank" rel="noopener"><span>Send on WhatsApp</span></a>
+        <a class="btn btn-outline-dark" id="successMail"><span>Send by Email</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <div class="confetti" id="confetti" aria-hidden="true"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Flip.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
